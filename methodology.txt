@@ -1,0 +1,16 @@
+Radiation Sensor Data
+        ↓
+Preprocessing (normalize, windowing)
+        ↓
+ML Models (FNN, 1D-CNN, RF, XGBoost)
+        ↓
+Live Prediction (dose + event type)
+        ↓
+Onboard Decision (risk alert)
+
+Plots:
+
+1. Confusion matrix → classification performance
+2. Feature importance → physical relevance
+3. Distribution → dataset balance
+4. Prediction plot → model consistency
